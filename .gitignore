@@ -1,0 +1,35 @@
+# Environment and local configuration
+.env
+.Renviron
+
+# R files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Confidential source data and outputs
+data/
+database/
+chemical_master/
+private/
+outputs/
+reports/
+
+# Data and generated artifacts
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.html
+*.pdf
+*.png
+*.jpg
+*.rds
+*.RDS
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
